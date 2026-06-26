@@ -1,0 +1,299 @@
+/* ============================= */
+/* GOOGLE FONT */
+/* ============================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"]{
+    font-family:'Poppins',sans-serif;
+}
+
+/* ============================= */
+/* MAIN BACKGROUND */
+/* ============================= */
+
+.stApp{
+
+background:linear-gradient(135deg,#08152E,#0F2B5B,#183D78);
+
+color:white;
+
+}
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+
+section[data-testid="stSidebar"]{
+
+background:#242530;
+
+width:300px !important;
+
+border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+section[data-testid="stSidebar"] img{
+
+display:block;
+
+margin:auto;
+
+margin-top:10px;
+
+}
+
+section[data-testid="stSidebar"] h1{
+
+text-align:center;
+
+font-size:34px;
+
+font-weight:700;
+
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+
+.hero{
+
+padding-top:15px;
+
+padding-bottom:20px;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:58px;
+
+font-weight:800;
+
+color:white;
+
+margin-bottom:10px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+color:#C7D6F5;
+
+}
+
+/* ============================= */
+/* DASHBOARD CARD */
+/* ============================= */
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+padding:35px;
+
+border-radius:22px;
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.4s;
+
+text-align:center;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0px 15px 30px rgba(0,0,0,.35);
+
+}
+
+.card h1{
+
+font-size:48px;
+
+color:#24B4FF;
+
+font-weight:700;
+
+}
+
+.card p{
+
+font-size:22px;
+
+color:white;
+
+}
+
+/* ============================= */
+/* GLASS BAR */
+/* ============================= */
+
+.glass-bar{
+
+height:55px;
+
+margin-top:25px;
+
+margin-bottom:25px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+}
+
+/* ================================= */
+/* INPUT LABELS */
+/* ================================= */
+
+label{
+
+font-size:18px !important;
+
+font-weight:500 !important;
+
+color:white !important;
+
+}
+
+/* ================================= */
+/* INPUT BOXES */
+/* ================================= */
+
+.stNumberInput input{
+
+background:#2B2D39 !important;
+
+border-radius:12px !important;
+
+color:white !important;
+
+height:50px;
+
+}
+
+.stSelectbox div[data-baseweb="select"]{
+
+background:#2B2D39;
+
+border-radius:12px;
+
+}
+
+/* ================================= */
+/* SLIDER */
+/* ================================= */
+
+.stSlider{
+
+padding-top:10px;
+
+padding-bottom:10px;
+
+}
+
+/* ================================= */
+/* BUTTON */
+/* ================================= */
+
+.stButton button{
+
+height:68px;
+
+border-radius:18px;
+
+background:linear-gradient(
+90deg,
+#00C6FF,
+#0072FF
+);
+
+font-size:22px;
+
+font-weight:700;
+
+border:none;
+
+color:white;
+
+transition:.35s;
+
+}
+
+.stButton button:hover{
+
+transform:scale(1.02);
+
+box-shadow:0px 12px 30px rgba(0,153,255,.45);
+
+}
+
+/* ================================= */
+/* H2 */
+/* ================================= */
+
+h2{
+
+font-size:42px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+/* ============================= */
+/* MAIN TITLE */
+/* ============================= */
+
+.main-title{
+
+    text-align:center;
+
+    font-size:68px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-top:20px;
+
+    margin-bottom:8px;
+
+    line-height:1.2;
+
+}
+
+/* ============================= */
+/* SUB TITLE */
+/* ============================= */
+
+.sub-title{
+
+    text-align:center;
+
+    font-size:24px;
+
+    color:#C7D6F5;
+
+    margin-bottom:35px;
+
+}
